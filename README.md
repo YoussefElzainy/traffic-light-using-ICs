@@ -2,6 +2,10 @@
 
 A traffic light controller built entirely from discrete ICs, with no microcontroller or programmable device (April 2025).
 
+## Overview Diagram
+
+![Traffic Light Controller Using Logic ICs overview diagram](docs/overview.png)
+
 ## Components
 
 - 555 timer as the clock source
